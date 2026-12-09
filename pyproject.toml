@@ -1,12 +1,38 @@
 [build-system]
-# Minimum requirements for the build system to execute.
-requires = ["setuptools>=42", "wheel"]  # PEP 508 specifications.
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
+
+[project]
+name = "Pello"
+version = "1.0.4"
+description = "An example Python Hello World package"
+readme = "README.md"
+license = "MIT-0"
+license-files = ["LICENSE.txt"]
+authors = [
+    { name = "Tomáš Hrnčiar", email = "tomas.hrnciar@me.com" },
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+color = ["blessings"]
+
+[project.scripts]
+pello_greeting = "pello.pello_greeting:greeting"
+
+[project.urls]
+Homepage = "https://github.com/fedora-python/Pello"
+
+[tool.setuptools]
+packages = ["pello"]
 
 [tool.tox]
 legacy_tox_ini = """
 [tox]
-envlist = py36, py37, py38, py39, lint
+envlist = py39, py312, py313, py314, py315, py316, lint
 
 [testenv]
 deps = pytest >= 3.0.0

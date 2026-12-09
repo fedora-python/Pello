@@ -67,7 +67,7 @@ Beginner RPM packaging guides have traditionally featured simple example
 programs `hello` (in Bash), `cello` (in C) and `pello` (in Python).
 
 This project is not a simple script, but a full Python project with associated
-metadata (in `pyproject.toml` and `setup.py`).
+metadata (in `pyproject.toml`).
 This metadata should be converted, as automatically as possible,
 into RPM metadata.
 
